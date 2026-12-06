@@ -1,7 +1,7 @@
 <h1 align="center">My wallpaper collection</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/github/directory-file-count/nginxleafs/wallpapers/wallpapers?type=file&style=for-the-badge&color=purple" alt="Number of wallpapers">
+  <img src="https://img.shields.io/github/directory-file-count/nginxleafs/wallpapers/wallpapers?type=file&color=purple" alt="Number of wallpapers">
   <img src="https://img.shields.io/github/license/nginxleafs/wallpapers" alt="License">
 </p>
 
